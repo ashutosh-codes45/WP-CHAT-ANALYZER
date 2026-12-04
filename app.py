@@ -46,8 +46,12 @@ if file :
         st.header('Monthly Timeline')
 
         fig, ax = plt.subplots()
+        fig, ax = plt.subplots(figsize=(12, 5))
         ax.plot(time_df['month_year'], time_df['message'], color='green')
-        plt.xticks(rotation='vertical')
+
+        ax.xaxis.set_major_locator(ticker.MaxNLocator(nbins=12))
+        plt.xticks(rotation=45, ha='right')
+        
         plt.xlabel('Month-Year')
         plt.ylabel('Messages')
         plt.title('Monthly Trend')
