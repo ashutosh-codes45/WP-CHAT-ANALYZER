@@ -33,7 +33,7 @@ A Python-based web application to analyze WhatsApp chat exports and visualize me
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/WP-CHAT-ANALYZER.git
+git clone https://github.com/ashutosh-codes45/WP-CHAT-ANALYZER.git
 cd WP-CHAT-ANALYZER
 ```
 
